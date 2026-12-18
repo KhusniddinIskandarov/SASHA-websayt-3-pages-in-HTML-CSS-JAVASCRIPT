@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "/html/all.html", "permanent": false }
+  ]
+}
